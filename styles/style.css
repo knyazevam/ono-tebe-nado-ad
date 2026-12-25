@@ -1,1 +1,133 @@
 /* место для вашего кода */
+h1,
+.auction-menu {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 100%;
+}
+.auction-menu {
+    text-transform: lowercase;
+}
+.header {
+    display: grid;
+    grid-template-columns: 1fr 148px 1fr;
+    grid-template-rows:293px ;
+    align-items: center;
+    justify-self: center;
+    /* column-gap: 38.52px; */
+    /* padding-left:50px ;
+    padding-right: 50px; */
+    width: 1000px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 391.48px;
+}
+
+.auction-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    list-style-image: url(../images/list_marker.svg);
+    align-content: center;
+
+} 
+.auction-menu li {
+    padding-left: 10.48px; 
+    padding-right: 10px;
+    
+}
+.auction-menu li:first-child{
+    list-style: none;
+    padding-left: 0;
+}
+
+.auction-menu li:last-child {
+    padding-right: 0;
+}
+.auction-menu a {
+    color: black;
+    text-decoration: underline;
+}
+
+.logo img {
+    width: 148px;
+    height: 105px;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    max-width: 240px;
+    text-align: left;
+    justify-self: right;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h2 {
+    font-size: 100px;
+    font-weight: 700;
+    font-style: bold;
+    /* line-height: 114.9; */
+    letter-spacing: 30%;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+
+}
+
+.cover {
+    background-image: linear-gradient(rgb(0 0 0 / 45%), rgb(0 0 0 / 45%)), url('../images/cover.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1100px;
+    height: 757px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 165px 50px 50px 50px;
+}
+
+
+
+
+.subline {
+    font-size: 22px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 28px;
+    text-transform: uppercase;
+    color: white;
+}
+
+button {
+    font-size: 22px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 28px;
+    text-transform: uppercase;
+    color: white;
+    border: 1px white solid;
+    text-align:center ;
+    background-color: transparent;
+}
+
+
+
