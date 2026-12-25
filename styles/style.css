@@ -1,34 +1,33 @@
 /* место для вашего кода */
-h1,
-.auction-menu {
+.header__address,
+.contacts a,
+.header__links-list {
     font-size: 18px;
     font-weight: 400;
     font-style: normal;
     line-height: 100%;
 }
-.auction-menu {
+.header__links-list {
     text-transform: lowercase;
 }
 .header {
     display: grid;
-    grid-template-columns: 1fr 148px 1fr;
+    grid-template-columns: 1fr min-content 1fr;
     grid-template-rows:293px ;
     align-items: center;
     justify-self: center;
-    /* column-gap: 38.52px; */
-    /* padding-left:50px ;
-    padding-right: 50px; */
+    
     width: 1000px;
 }
 
-.menu {
+.header__menu {
     display: flex;
     flex-direction: row;
     gap: 10px;
     width: 391.48px;
 }
 
-.auction-menu {
+.header__links-list {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -37,35 +36,50 @@ h1,
     align-content: center;
 
 } 
-.auction-menu li {
+.header__links-list-item {
     padding-left: 10.48px; 
     padding-right: 10px;
     
 }
-.auction-menu li:first-child{
+.header__links-list-item_no-bullit{
     list-style: none;
     padding-left: 0;
 }
 
-.auction-menu li:last-child {
+.header__links-list-item:last-child {
     padding-right: 0;
 }
-.auction-menu a {
+.header__link{
     color: black;
     text-decoration: underline;
 }
 
-.logo img {
+.header__logo-image img {
     width: 148px;
     height: 105px;
 }
 
-.contacts {
+.address {
     display: flex;
     flex-direction: column;
     max-width: 240px;
     text-align: left;
-    justify-self: right;
+    justify-self: end;
+    align-items: flex-start;
+}
+
+.address__link {
+    font-style: normal;
+}
+
+
+
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
 }
 
 
@@ -76,48 +90,82 @@ h1,
 
 
 
+.cover {
+    background-image:  url('../images/cover.jpg');
+    background-position: -140px;
+    background-repeat: no-repeat;
+    background-size:cover;
+    
+    width: 1100px;
+    min-height: 757px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 165px 50px 0px 50px;
+    position: relative;
+}
 
+.aligned-text{
+    display: block;
+    height: 130px;
+    
+}
+.aligned-text_left {
+    text-align: left;
+}
+.aligned-text_center {
+    text-align: center;
+}
+.aligned-text_right {
+    text-align: right;
+    /* position: relative;
+    left: 12px; */
+}
 
-
-
-
-
-
-
-h2 {
+.no-space{
+    letter-spacing: 0;
+}
+h1 {
     font-size: 100px;
     font-weight: 700;
-    font-style: bold;
+    font-style:normal;
     /* line-height: 114.9; */
     letter-spacing: 30%;
     color: rgb(255, 255, 255);
     text-transform: uppercase;
+    position: relative;
+    z-index: 2;
 
 }
 
-.cover {
-    background-image: linear-gradient(rgb(0 0 0 / 45%), rgb(0 0 0 / 45%)), url('../images/cover.jpg');
-    background-repeat: no-repeat;
-    background-size: cover;
-    width: 1100px;
-    height: 757px;
-    background-color: rgba(0, 0, 0, 0.5);
-    padding: 165px 50px 50px 50px;
+.cover__description{
+    padding-top: 106px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
 
-
-
-
-.subline {
+.cover__description-text {
     font-size: 22px;
     font-weight: 400;
     font-style: normal;
     line-height: 28px;
     text-transform: uppercase;
     color: white;
+    position: relative;
+    z-index: 2;
+    letter-spacing: 0%;
+    display: flex;
+    flex-direction: row;
+    gap: 19px;
+    align-items: center;
 }
 
-button {
+
+.small_letter_space{letter-spacing: -0.5px ;}
+.middle_letter_space{letter-spacing: 0;}
+.big_letter_space{letter-spacing: 1px ;}
+
+
+.bet-button {
     font-size: 22px;
     font-weight: 400;
     font-style: normal;
@@ -127,7 +175,157 @@ button {
     border: 1px white solid;
     text-align:center ;
     background-color: transparent;
+    position: relative;
+    z-index: 2;
+    padding: 12px 31px;
+
+    
 }
 
 
 
+
+
+
+
+
+
+.lots {
+    margin: 180px 24px 0px;
+
+}
+
+.lots__heading {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0;
+    margin: 25px;
+    text-transform: uppercase;
+}
+
+.lots__card-list {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    list-style: none;
+}
+
+.lots__card-list-item{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.card_type_film {
+    background-image: url('../images/card-lot-01.jpg');
+}
+.card_type_book {
+    background-image: url('../images/card-lot-02.jpg');
+}
+
+.card_type_picture {
+    background-image: url('../images/card-lot-03.jpg');
+}
+
+
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 334px;
+    height: 596px;
+    background-color: blanchedalmond;
+    padding: 48px 40px;
+ 
+    box-sizing: border-box;
+    list-style: none;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.card__text {
+    margin-top: auto;
+    font-weight: 400;
+    margin-bottom: 0;
+    font-size: 20px;
+    line-height: 120%;
+    max-width: 254px;
+    font-style: normal;
+    color: white;
+    
+    letter-spacing: 0;
+
+}
+
+.card-link {
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    text-decoration: underline solid;
+    color: white;
+    text-decoration-thickness: 1px;
+}
+
+.card-link,
+.card__text {
+    position: relative;
+    z-index: 2;
+    color: white;
+} 
+
+
+
+
+
+.lots__look-more-link {
+    display: inline-block;
+    margin-top: 25px;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+.about {
+    display: grid;
+    grid-template-columns: 240px 693px  ;
+    column-gap: 72px;
+    height: 595px ;
+    margin: 120px 24px  ;
+}
+
+.about__circle {
+    width: 240px;
+    height: 240px;
+    background-color: black;
+    border-radius:50% ;
+    border: 1px solid black;
+    position: relative;
+    bottom: 120px;
+    z-index: 1;
+}
+.about__logo-image {
+    z-index: 2;
+    position: relative;
+    width: 148px;
+    height: 114px;
+    align-content: center;
+}
+
+.about__column {
+    padding-top: 133px;
+}

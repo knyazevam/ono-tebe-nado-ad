@@ -12,22 +12,22 @@
   <body>
     <header class="header">
 
-      <nav class="menu">
-        <ul class="auction-menu">
-          <li>Главная</li>
-          <li><a href ="#lots">Посмотреть лоты</a></li>
-          <li><a href= "#about">Об аукционе</a></li>
+      <nav class="header__menu">
+        <ul class="header__links-list">
+          <li class="header__links-list-item header__links-list-item_no-bullit">Главная</li>
+          <li class="header__links-list-item"><a class="header__link" href ="#lots">Посмотреть лоты</a></li>
+          <li class="header__links-list-item"><a class="header__link" href= "#about">Об аукционе</a></li>
         </ul>
       </nav>
 
-      <a class="logo"> 
+      <a class="header__logo-image"> 
         <img src="images/logo-black.svg" alt="черный логотип сайта">
       </a>
 
-      <address class="contacts">
-        <h1>+9 999 555 5555</h1>
-        <h1>info@sobaka.ge</h1>
-        <h1>наб. Принсенграхт 263- 265, Амстердам</h1>
+      <address class="address">
+        <a class="address__link" href="tel:+99995555555">+9 999 555 5555</a>
+        <a class="address__link" href="mailto:info@sobaka.ge">info@sobaka.ge</a>
+        <p class="header__address">наб. Принсенграхт 263- 265, Амстердам</p>
     
       </address>
 
@@ -36,33 +36,48 @@
     <main>
 
       <section class ="cover">
-        <div class="title">
-          <h2>ОНО</h2>
-          <h2>ТЕБЕ</h2>
-          <h2>НАДО</h2>
-        </div>
-
-        <div class="description">
-          <p class="subline">Аукцион вещей, вкоторые никто не верил</p>
-          <button>Сделать ставку</button>
+        <div class="overlay"></div>
+       
+          <h1 class="cover__title"> 
+            <span class="aligned-text aligned-text_left">Оно</span> 
+            <span class="aligned-text aligned-text_center" >ТЕБЕ</span> 
+            <span class="aligned-text aligned-text_right">НАД<span class="no-space">О</span></span>
+          </h1>
+       
+        <div class="cover__description">
+          <p class="cover__description-text">
+            <span class="small_letter_space" >Аукцион </span>
+            <span class="middle_letter_space" >вещей, </span>
+            <span class="middle_letter_space" >в</span>
+            <span class="middle_letter_space" >которые </span>
+            <span class="big_letter_space" >никто </span>
+            <span class="big_letter_space" > не</span>
+            <span class="big_letter_space" >верил </span>
+          </p>
+          <button class="bet-button">Сделать ставку</button>
         </div>
       </section>
 
       <section class = "lots" >
-        <h3 id="lots">ЛОТЫ</h3>
-        <ul>
-          <li>
-            <a>Фильм режиссёра, который бросил киношколу</a>
-            <article>
+        <h2 class="lots__heading" id="lots">ЛОТЫ</h2>
+        <ul class="lots__card-list">
+          
+
+          <li class="card lots__card-list-item card_type_film">
+            <div class="overlay"></div>
+            <a class="card-link">Фильм режиссёра, который бросил киношколу</a>
+            <article class="card__text">
               Не просто бросил, а ушёл с первой лекции. 
               Какой была бы ваша ставка, если бы вы не знали,
               что режиссёр — Пол Томас Андерсон?
             </article>
+
           </li>
 
-          <li>
-            <a>Книга, где описан один скучный день из жизни рекламного агента</a>
-            <article>
+          <li class="card lots__card-list-item card_type_book">
+            <div class="overlay"></div>
+            <a class="card-link">Книга, где описан один скучный день из жизни рекламного агента</a>
+            <article class="card__text">
               Объёмом почти в тысячу страниц.
               Иногда без знаков препинания и с переходами на 
               древнеанглийский. В ней одновременно рассказывается
@@ -73,9 +88,11 @@
             </article>
           </li>
 
-          <li>
-            <a>Картина, которую повторит даже 5-летний сын маминой подруги</a>
-            <article>
+          <li class="card lots__card-list-item card_type_picture">
+
+            <div class="overlay"></div>
+            <a class="card-link">Картина, которую повторит даже 5-летний сын маминой подруги</a>
+            <article class="card__text">
               Ну действительно, там линия, тут кружочек, а здесь
               и вовсе что-то похожее на инфузорию-туфельку.
               Никаких полей, лесов, котиков... Сколько бы вы на такое 
@@ -83,14 +100,30 @@
               что это — одна из революционных работ Кандинского?
             </article>
           </li>
+
+
+
+
+
         </ul>
-        <a>посмотреть больше</a>
+        <a class="lots__look-more-link">посмотреть больше</a>
       </section>
 
       <section class = "about">
-        <img>
-        <div>
-          <h3 id="about">Об аукционе</h3>
+
+
+        <div class about__logo>
+        <img class="about__logo-image" src="images/logo-white.svg">
+        <div class="about__circle"></div>
+        </div>
+
+
+
+
+        <div class="about__column">
+
+          <h3 id="about" class="about__title">Об аукционе</h3>
+          <div class="about__text">
           <p>
             Здесь вы не встретите очередное пафосное собрание невероятно
             дорогого антиквариата. Наши лоты вообще не должны были попасть 
@@ -107,6 +140,9 @@
             Когда в эти вещи не верил никто, продолжали верить их создатели. 
             И сейчас эти лоты стали культовыми. 
           </p>
+          </div>
+
+
         </div>
       </section>
 
