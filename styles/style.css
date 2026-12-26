@@ -305,7 +305,7 @@ h1 {
     grid-template-columns: 240px 693px  ;
     column-gap: 72px;
     height: 595px ;
-    margin: 120px 24px  ;
+    margin: 120px 24px 120px 71px ;
 }
 
 .about__circle {
@@ -315,7 +315,7 @@ h1 {
     border-radius:50% ;
     border: 1px solid black;
     position: relative;
-    bottom: 120px;
+    bottom: 90px;
     z-index: 1;
 }
 .about__logo-image {
@@ -323,9 +323,107 @@ h1 {
     position: relative;
     width: 148px;
     height: 114px;
-    align-content: center;
+    top: 95px;
+    left: 45px;
 }
 
 .about__column {
     padding-top: 133px;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.about__title {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    text-transform: uppercase;
+}
+
+.about__text {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    
+}
+
+
+
+
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 50px 82px 50px;
+}
+
+.footer__address {
+    
+    display: flex;
+    flex-direction: column;
+    max-width: 264.57px;
+    text-align: left;
+    justify-self: end;
+    align-items: flex-start;
+
+}
+
+.footer__links-list {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 24.3px;
+}
+
+
+.footer__menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 391.48px;
+}
+
+
+.footer__links-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    align-content: center;
+    list-style: none;
+    text-transform: lowercase;
+
+} 
+.footer__links-list-item {
+    padding-left: 10.48px; 
+    padding-right: 10px;
+    
+}
+.footer__links-list-item_no-bullit{
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer__links-list-item:last-child {
+    padding-right: 0;
+}
+.footer__link{
+    color: black;
+    text-decoration: underline;
+}
+
+.footer__social-list {
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+}
+
+.footer__social-list-item{
+    width: 48px;
+    height: 48px;
 }
