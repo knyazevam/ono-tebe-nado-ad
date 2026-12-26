@@ -208,6 +208,7 @@ h1 {
 .card_type_film {
     background-image: url('../images/card-lot-01.jpg');
 }
+
 .card_type_book {
     background-image: url('../images/card-lot-02.jpg');
 }
@@ -291,6 +292,7 @@ h1 {
     bottom: 90px;
     z-index: 1;
 }
+
 .about__logo-image {
     z-index: 2;
     position: relative;
